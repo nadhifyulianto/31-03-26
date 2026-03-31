@@ -1,0 +1,42 @@
+/*mobile/hp*/
+@media only screen and (min-width:420px){
+    body{
+        background-color: blue;
+    }
+    h1{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: large;
+    }
+    p{
+        font-size: large;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+}
+/*tablet*/
+@media only screen and (min-width:720px){
+    body{
+        background-color: cadetblue;
+    }
+    h1{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: x-large;
+    }
+    p{
+        font-size: x-large;
+        font-variation-settings: calc();
+    }
+}
+/*laptop/pc*/
+@media only screen and (min-width:1024px){
+    body{
+        background-color: aquamarine;
+    }
+    h1{
+        font-family: 'Courier New', Courier, monospace;
+        font-size: xx-large;
+    }
+    p{
+        font-size: xx-large;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+}
